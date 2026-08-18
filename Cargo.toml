@@ -1,0 +1,13 @@
+[package]
+name = "circlejerk"
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.85"
+description = "A tiny in-memory opinion tracker for measuring group consensus"
+license = "MIT"
+readme = "README.md"
+documentation = "https://docs.rs/circlejerk"
+keywords = ["consensus", "opinion", "voting"]
+categories = ["algorithms", "data-structures"]
+
+[dependencies]
